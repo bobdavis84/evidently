@@ -80,9 +80,9 @@ setup_args = dict(
     extras_require={
         "dev": [
             "pip-audit>=2.7.2",
-            "wheel==0.38.1",
+            "wheel==0.46.3",
             "setuptools==65.5.1; python_version < '3.12'",
-            "setuptools==68.2.2; python_version >= '3.12'",
+            "setuptools==78.1.1; python_version >= '3.12'",
             "jupyter==1.0.0",
             "mypy==1.1.1",
             "pandas-stubs>=1.3.5",
@@ -92,7 +92,7 @@ setup_args = dict(
             "types-dataclasses==0.6",
             "types-python-dateutil==2.8.19",
             "types-ujson>=5.4.0",
-            "pillow==10.3.0",
+            "pillow==12.1.1",
             "httpx==0.27.0",
             "ruff==0.3.7",
             "pre-commit==3.5.0",
