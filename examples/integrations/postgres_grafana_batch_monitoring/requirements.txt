@@ -3,10 +3,10 @@ evidently==0.3.1
 fastparquet==2023.2.0
 httpx==0.23.3
 pandas==1.5.3
-python-dotenv>=0.5.1
-prefect==2.9.0
+python-dotenv>=1.2.2
+prefect==2.20.17
 psycopg2-binary==2.9.5
-pyarrow==11.0.0
-scikit-learn==1.2.2
+pyarrow==24.0.0
+scikit-learn==1.8.0
 sqlalchemy
 tqdm
